@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Really… 😢</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Nunito:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  height:100vh;margin:0;overflow:hidden;
+  background:linear-gradient(#1e272e,#485460);
+  font-family:'Nunito',sans-serif;color:white;text-align:center;
+}
+h1{font-family:'Sacramento',cursive;font-size:3rem;margin-top:70px;}
+.drop{
+  position:absolute;width:2px;height:20px;
+  background:rgba(255,255,255,.4);
+  animation:rain 1s linear infinite;
+}
+@keyframes rain{to{transform:translateY(120vh);}}
+a{
+  display:inline-block;margin-top:30px;
+  background:#ff4d6d;padding:15px 36px;
+  border-radius:40px;color:white;text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>That really hurt… 😢</h1>
+<p>
+I still care though 💔  
+<br><br>
+Please rethink…
+</p>
+
+<a href="yes.html">Come back ❤️</a>
+
+<script>
+for(let i=0;i<140;i++){
+  const d=document.createElement("div");
+  d.className="drop";
+  d.style.left=Math.random()*100+"vw";
+  d.style.animationDuration=0.5+Math.random()+"s";
+  document.body.appendChild(d);
+}
+</script>
+
+</body>
+</html>

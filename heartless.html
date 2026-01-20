@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Wait 😔</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Nunito:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  height:100vh;margin:0;overflow:hidden;
+  background:linear-gradient(135deg,#3a3a52,#5a5a7a);
+  font-family:'Nunito',sans-serif;color:white;text-align:center;
+}
+h1{font-family:'Sacramento',cursive;font-size:3.2rem;margin-top:70px;}
+.popup{
+  position:absolute;max-width:260px;padding:14px 18px;
+  background:rgba(255,255,255,.18);
+  border-radius:20px;font-size:14px;
+  opacity:0;animation:popup 10s infinite;
+}
+@keyframes popup{
+  0%{opacity:0}15%{opacity:1}60%{opacity:1}100%{opacity:0}
+}
+a{
+  display:inline-block;margin:15px;
+  padding:15px 36px;border-radius:40px;
+  background:#ff4d6d;color:white;text-decoration:none;
+}
+.gray{background:#6c757d;}
+</style>
+</head>
+
+<body>
+
+<h1>Are you really this heartless? 💔</h1>
+<p>
+Doing this to such a cute person 🥺  
+<br><br>
+That’s cold… really cold 😔
+</p>
+
+<div class="popup" style="top:30%;left:10%">That hurt 💔</div>
+<div class="popup" style="top:55%;right:10%;animation-delay:3s">Still hoping you rethink 😢</div>
+
+<a href="yes.html">Okay okay… sorry ❤️</a>
+<a href="sad.html" class="gray">Still no 😐</a>
+
+</body>
+</html>

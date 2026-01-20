@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>The Question 💐</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Nunito:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  height:100vh;margin:0;overflow:hidden;
+  background:linear-gradient(135deg,#fff0f3,#ffe6eb);
+  display:flex;justify-content:center;align-items:center;
+  font-family:'Nunito',sans-serif;text-align:center;
+}
+h1{font-family:'Sacramento',cursive;font-size:3.2rem;}
+a{
+  margin:15px;padding:16px 36px;border-radius:40px;
+  font-size:18px;text-decoration:none;color:white;
+}
+.yes{background:#ff4d6d;}
+.no{background:#6c757d;}
+.float{position:absolute;bottom:-30px;animation:float 7s linear infinite;opacity:.6;}
+@keyframes float{to{transform:translateY(-120vh);opacity:0;}}
+</style>
+</head>
+
+<body>
+
+<div>
+  <h1>Will you be my Valentine? 💖</h1>
+  <a class="yes" href="yes.html">Yes ❤️</a>
+  <a class="no" href="heartless.html">No 💔</a>
+</div>
+
+<script>
+const icons=["🌹","💐","🌸","🌺","💖"];
+setInterval(()=>{
+  const e=document.createElement("div");
+  e.className="float";e.innerHTML=icons[Math.random()*icons.length|0];
+  e.style.left=Math.random()*100+"vw";
+  e.style.fontSize=22+Math.random()*20+"px";
+  e.style.animationDuration=6+Math.random()*4+"s";
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),9000);
+},350);
+</script>
+
+</body>
+</html>
